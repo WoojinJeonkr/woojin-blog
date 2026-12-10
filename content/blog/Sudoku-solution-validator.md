@@ -2,7 +2,7 @@
 external: false
 title: "Sudoku solution validator"
 tag: [Python]
-date: 2026-12-11
+date: 2026-12-10
 ---
 
 ## 1. Problem
